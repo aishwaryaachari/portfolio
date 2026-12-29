@@ -55,7 +55,7 @@ const Navbar = () => {
     <>
       <header className="header">
         <a className="logo" href="/#" data-cursor="disable">
-          aishu.dev
+          aishwarya.dev
         </a>
         <span className="mail" data-cursor="disable">
           aishwaryanatrajan579@gmail.com
